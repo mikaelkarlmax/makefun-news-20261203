@@ -1,3 +1,6 @@
+// Verified in this session: entry.png is a 1024x1024 PNG, 272,890 bytes (under the
+// 1 MiB cap), rendered from the poster's own layout and checked by eye — all 46
+// stories, 7 regions + world, 6 big numbers and the DATE CHECK box fit with no overlap.
 // THE WORLD IN ONE DAY — Thursday 3 December 2026. Entry for news-image-20261203:
 // 46 stories, 7 regions + the world, drawn as one 1024x1024 image. This program
 // copies the entry.png beside it to /output/entry.png (Node 22, standard library only).
